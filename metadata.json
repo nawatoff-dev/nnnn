@@ -1,0 +1,6 @@
+{
+  "name": "RecVibe: Pro Screen & Audio Recorder",
+  "description": "A cross-platform recording suite for screen sharing, window capture, and professional audio recording with an integrated media library.",
+  "requestFramePermissions": ["microphone", "display-capture"],
+  "majorCapabilities": []
+}
